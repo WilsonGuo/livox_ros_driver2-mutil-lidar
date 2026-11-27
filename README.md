@@ -1,3 +1,8 @@
+#### livox_ros_driver2-mutil-lidar 基于原版 Livox ROS Driver 2，增强了多雷达独立配置能力。支持按设备 IP 分别设置 Topic 和 Frame ID，并通过 YAML 灵活配置，解决多台 Livox 雷达点云同名、坐标系冲突的问题，为多雷达标定、同步分析及点云融合提供更清晰易用的驱动基础。
+
+----
+
+
 # Livox ROS Driver 2
 
 Livox ROS Driver 2 is the 2nd-generation driver package used to connect LiDAR products produced by Livox, applicable for ROS (noetic recommended) and ROS2 (foxy or humble recommended).
